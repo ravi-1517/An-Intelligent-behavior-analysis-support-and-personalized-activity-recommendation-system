@@ -1,0 +1,19 @@
+# XAMPP
+/apache/logs/
+/mysql/data/
+
+# Environment files
+.env
+.env.local
+
+# Cache & temp
+/tmp/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
